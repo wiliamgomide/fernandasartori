@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO Primário & Local -->
+  <title>Psicóloga Clínica Fernanda Sartori Gonçalves | Atendimento Presencial e Online</title>
+  <meta name="description" content="Psicoterapia clínica humanizada com a Psicóloga Fernanda Sartori Gonçalves. Um espaço seguro, ético e acolhedor para ansiedade, depressão, maternidade e autoconhecimento. Atendimento presencial e online." />
+  <meta name="keywords" content="Psicóloga Clínica Fernanda Sartori Gonçalves, Psicóloga atendimento online e presencial, Psicoterapia acolhedora, Terapia para ansiedade, Psicóloga maternidade e saúde da mulher, Psicóloga LGBTQ+ friendly" />
+  <meta name="author" content="Fernanda Sartori Gonçalves" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Compartilhamento Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Psicóloga Clínica Fernanda Sartori Gonçalves | Escuta e Acolhimento" />
+  <meta property="og:description" content="Um espaço seguro de escuta, acolhimento e autoconhecimento para você reencontrar seu equilíbrio emocional. Agende sua sessão." />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Google Fonts: Cormorant Garamond (Serifada elegante) + Plus Jakarta Sans (Sans-serif limpa e acolhedora) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuração Personalizada Tailwind (Paleta Serene Sage, Off-White Creme, Terracota Suave e Grafite) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#FCFBF8',
+              100: '#F7F4EE',
+              200: '#EFE9DE',
+              300: '#E2D8C7',
+            },
+            sage: {
+              50: '#F3F6F4',
+              100: '#E3EAE5',
+              200: '#C7D6CC',
+              500: '#647D6E',
+              600: '#4F6759',
+              700: '#3D5145',
+              800: '#2E3D34',
+            },
+            terracotta: {
+              50: '#FBF5F2',
+              100: '#F4E5DE',
+              400: '#D18B70',
+              500: '#C2785C',
+              600: '#A86146',
+            },
+            graphite: {
+              700: '#474B49',
+              800: '#333735',
+              900: '#222524',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 40px -10px rgba(61, 81, 69, 0.08)',
+            'card': '0 4px 24px -2px rgba(46, 61, 52, 0.05)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Schema.org JSON-LD para SEO Local e Profissional de Saúde -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["MedicalBusiness", "LocalBusiness"],
+    "name": "Psicóloga Clínica Fernanda Sartori Gonçalves",
+    "description": "Psicoterapia clínica humanizada, ética e acolhedora. Atendimento presencial e online para ansiedade, depressão, luto, saúde da mulher e autoconhecimento.",
+    "telephone": "+55-54-99651-9944",
+    "url": "https://www.fernandasartoripsicologia.com.br",
+    "priceRange": "$$",
+    "medicalSpecialty": "Psychology",
+    "availableService": [
+      {
+        "@type": "MedicalTherapy",
+        "name": "Psicoterapia Individual Presencial"
+      },
+      {
+        "@type": "MedicalTherapy",
+        "name": "Psicoterapia Individual Online"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "17",
+      "bestRating": "5"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "RS",
+      "addressCountry": "BR"
+    },
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "Brasil"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Ajustes finos de tipografia e animações suaves */
+    body {
+      background-color: #FCFBF8;
+      color: #333735;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+
+    /* Animação suave de entrada ao rolar */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Acordeão FAQ suave */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s ease-out;
+    }
+    .faq-item.open .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-item.open .faq-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-sage-200 selection:text-sage-800 overflow-x-hidden">
+
+  <!-- =========================================================
+       1. CABEÇALHO (NAVBAR FIXA)
+  ========================================================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-cream-50/90 backdrop-blur-md border-b border-cream-200/80 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Assinatura da Marca -->
+        <a href="#inicio" class="group flex flex-col focus:outline-none">
+          <span class="font-serif text-xl sm:text-2xl font-semibold text-sage-800 tracking-tight group-hover:text-sage-600 transition-colors">
+            Fernanda Sartori Gonçalves
+          </span>
+          <span class="text-xs sm:text-[13px] font-medium text-sage-600 tracking-wide flex items-center gap-1.5">
+            <span>Psicóloga Clínica</span>
+            <span class="text-terracotta-500">•</span>
+            <span class="text-graphite-700/80">CRP 07/XXXXX</span>
+          </span>
+        </a>
+
+        <!-- Navegação Desktop -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-graphite-700" aria-label="Navegação Principal">
+          <a href="#inicio" class="hover:text-sage-600 transition-colors py-2">Início</a>
+          <a href="#como-funciona" class="hover:text-sage-600 transition-colors py-2">Como Funciona</a>
+          <a href="#areas" class="hover:text-sage-600 transition-colors py-2">Áreas de Acolhimento</a>
+          <a href="#sobre" class="hover:text-sage-600 transition-colors py-2">Sobre Mim</a>
+          <a href="#depoimentos" class="hover:text-sage-600 transition-colors py-2">Depoimentos</a>
+          <a href="#contato" class="hover:text-sage-600 transition-colors py-2">Contato</a>
+        </nav>
+
+        <!-- Botão CTA Desktop + Botão Menu Mobile -->
+        <div class="flex items-center gap-3">
+          <a 
+            href="https://wa.me/5554996519944?text=Ol%C3%A1%2C%20Fernanda!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20sess%C3%B5es."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center gap-2 bg-sage-600 hover:bg-sage-700 text-white text-sm font-medium px-5 py-2.5 rounded-full shadow-sm hover:shadow transition-all duration-200"
+          >
+            <span>Agendar Sessão</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+
+          <!-- Botão Menu Mobile -->
+          <button 
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            class="lg:hidden p-2.5 rounded-xl text-sage-800 hover:bg-sage-100/70 transition-colors focus:outline-none focus:ring-2 focus:ring-sage-500"
+          >
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Dropdown Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cream-50 border-b border-cream-200 px-4 pt-2 pb-6 shadow-soft">
+      <nav class="flex flex-col space-y-1 text-base font-medium text-graphite-800">
+        <a href="#inicio" class="mobile-link px-3 py-3 rounded-xl hover:bg-sage-50 hover:text-sage-700 transition-colors">Início</a>
+        <a href="#como-funciona" class="mobile-link px-3 py-3 rounded-xl hover:bg-sage-50 hover:text-sage-700 transition-colors">Como Funciona</a>
+        <a href="#areas" class="mobile-link px-3 py-3 rounded-xl hover:bg-sage-50 hover:text-sage-700 transition-colors">Áreas de Acolhimento</a>
+        <a href="#sobre" class="mobile-link px-3 py-3 rounded-xl hover:bg-sage-50 hover:text-sage-700 transition-colors">Sobre Mim</a>
+        <a href="#depoimentos" class="mobile-link px-3 py-3 rounded-xl hover:bg-sage-50 hover:text-sage-700 transition-colors">Depoimentos</a>
+        <a href="#contato" class="mobile-link px-3 py-3 rounded-xl hover:bg-sage-50 hover:text-sage-700 transition-colors">Contato</a>
+        <div class="pt-3 px-2">
+          <a 
+            href="https://wa.me/5554996519944?text=Ol%C3%A1%2C%20Fernanda!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20sess%C3%B5es."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full flex items-center justify-center gap-2 bg-sage-600 hover:bg-sage-700 text-white font-medium px-5 py-3.5 rounded-full shadow-sm transition-all"
+          >
+            <span>Agendar Sessão pelo WhatsApp</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         2. HERO SECTION (DOBRA PRINCIPAL)
+    ========================================================== -->
+    <section id="inicio" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 overflow-hidden">
+      <!-- Elementos decorativos orgânicos sutis no fundo -->
+      <div class="absolute top-20 right-0 -z-10 w-80 h-80 sm:w-[32rem] sm:h-[32rem] bg-sage-100/70 rounded-full blur-3xl opacity-80 translate-x-1/3"></div>
+      <div class="absolute bottom-0 left-0 -z-10 w-72 h-72 sm:w-96 sm:h-96 bg-terracotta-100/50 rounded-full blur-3xl opacity-70 -translate-x-1/3"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Coluna de Texto (7 colunas no desktop) -->
+          <div class="lg:col-span-7 space-y-6 sm:space-y-7 text-left">
+            
+            <!-- Badge Superior -->
+            <div class="inline-flex flex-wrap items-center gap-2 bg-cream-100 border border-cream-300/80 px-3.5 py-2 rounded-full text-xs sm:text-[13px] font-medium text-sage-800 shadow-xs">
+              <span class="inline-flex items-center gap-1 text-terracotta-600 font-semibold">
+                Avaliação 4.9 <span aria-label="5 estrelas" class="tracking-tighter">★★★★★</span>
+              </span>
+              <span class="text-sage-600">no Google</span>
+              <span class="text-cream-300">|</span>
+              <span class="inline-flex items-center gap-1.5 text-sage-700">
+                <span class="w-2 h-2 rounded-full bg-sage-500"></span>
+                Espaço Seguro e Acolhedor (LGBTQ+ Friendly)
+              </span>
+            </div>
+
+            <!-- Headline (H1) -->
+            <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.35rem] font-semibold text-sage-800 leading-[1.15] tracking-tight">
+              Um espaço seguro de escuta, acolhimento e autoconhecimento para você reencontrar seu equilíbrio emocional.
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-base sm:text-lg text-graphite-700 leading-relaxed max-w-2xl">
+              Psicoterapia clínica humanizada com foco no seu bem-estar, fortalecimento emocional e qualidade de vida — no atendimento presencial ou online.
+            </p>
+
+            <!-- Botões de Ação -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+              <a 
+                href="https://wa.me/5554996519944?text=Ol%C3%A1%2C%20Fernanda!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20sess%C3%B5es."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 bg-sage-600 hover:bg-sage-700 text-white font-medium px-7 py-4 rounded-full shadow-soft hover:shadow-md transition-all duration-200 text-center"
+              >
+                <!-- Ícone WhatsApp SVG -->
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                </svg>
+                <span>Conversar pelo WhatsApp</span>
+              </a>
+
+              <a 
+                href="#como-funciona"
+                class="inline-flex items-center justify-center gap-2 bg-cream-100 hover:bg-cream-200/80 text-sage-800 border border-cream-300 font-medium px-6 py-4 rounded-full transition-colors text-center"
+              >
+                <span>Entender como funciona a terapia</span>
+              </a>
+            </div>
+
+            <!-- Selo de Sigilo e Ética -->
+            <p class="text-xs sm:text-sm text-graphite-700/80 flex items-center gap-2 pt-1">
+              <svg class="w-4 h-4 text-sage-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+              </svg>
+              <span>Atendimento pautado pelo Código de Ética Profissional do Psicólogo • Sigilo absoluto.</span>
+            </p>
+          </div>
+
+          <!-- Coluna de Imagem / Retrato Profissional (5 colunas no desktop) -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <!-- Moldura decorativa orgânica -->
+              <div class="absolute -inset-3 bg-gradient-to-tr from-sage-200/60 via-cream-200/60 to-terracotta-100/60 rounded-[2.25rem] rotate-2 -z-10"></div>
+              
+              <!-- Container da Foto Profissional -->
+              <div class="relative overflow-hidden rounded-[2rem] bg-cream-100 border border-cream-200 shadow-soft aspect-[4/5]">
+                <img 
+                  src="https://placehold.co/800x1000/E3EAE5/3D5145?text=Foto+Profissional%0AFernanda+Sartori+Gon%C3%A7alves%0A(Consult%C3%B3rio+Acolhedor)" 
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x1000/E3EAE5/3D5145?text=Fernanda+Sartori+Gon%C3%A7alves';"
+                  alt="Psicóloga Clínica Fernanda Sartori Gonçalves em ambiente claro e acolhedor"
+                  class="w-full h-full object-cover object-center"
+                />
+                
+                <!-- Card flutuante discreto sobre a imagem -->
+                <div class="absolute bottom-4 left-4 right-4 bg-cream-50/95 backdrop-blur-md p-4 rounded-2xl border border-cream-200/90 shadow-card">
+                  <p class="font-serif text-lg font-semibold text-sage-800 leading-snug">
+                    “Acolher a sua história com respeito, sem julgamentos e no seu tempo.”
+                  </p>
+                  <p class="text-xs text-sage-600 font-medium mt-1">
+                    Fernanda Sartori Gonçalves • Psicóloga Clínica
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ÁREAS DE ACOLHIMENTO E DEMANDAS ATENDIDAS
+    ========================================================== -->
+    <section id="areas" class="py-16 sm:py-24 bg-cream-100/70 border-y border-cream-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Cabeçalho da Seção -->
+        <div class="max-w-2xl mx-auto text-center mb-12 sm:mb-16 reveal">
+          <span class="text-xs font-semibold uppercase tracking-widest text-terracotta-600">
+            Cuidado Clínico Personalizado
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-sage-800 mt-2">
+            Áreas de Acolhimento e Escuta
+          </h2>
+          <p class="text-graphite-700 text-base sm:text-lg mt-3 leading-relaxed">
+            Cada processo terapêutico é único. Ofereço um espaço ético e sensível para compreender suas vivências e construir caminhos possíveis diante das suas demandas.
+          </p>
+        </div>
+
+        <!-- Grid de 4 Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          
+          <!-- Card 1: Ansiedade, Estresse e Sobrecarga Emocional -->
+          <article class="reveal bg-cream-50 rounded-3xl p-7 sm:p-8 border border-cream-200 shadow-card hover:shadow-soft hover:border-sage-200 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center mb-6">
+                <!-- Ícone Onda / Respiração / Calma -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-sage-800 mb-3">
+                Ansiedade, Estresse e Sobrecarga Emocional
+              </h3>
+              <p class="text-graphite-700 leading-relaxed text-sm sm:text-base">
+                Suporte acolhedor para lidar com preocupações excessivas, sensação constante de alerta, esgotamento mental e físico, promovendo recursos para a regulação emocional no dia a dia.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200/70 flex items-center text-xs font-medium text-sage-600">
+              <span>Escuta ativa e manejo emocional</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Depressão, Luto e Reconstrução de Sentido -->
+          <article class="reveal bg-cream-50 rounded-3xl p-7 sm:p-8 border border-cream-200 shadow-card hover:shadow-soft hover:border-sage-200 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-terracotta-100 text-terracotta-600 flex items-center justify-center mb-6">
+                <!-- Ícone Broto / Crescimento / Cuidado -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 7.5c0 2.9-2.35 5.25-5.25 5.25S5.25 10.4 5.25 7.5 7.6 2.25 10.5 2.25s5.25 2.35 5.25 5.25zm0 0c2.9 0 5.25 2.35 5.25 5.25s-2.35 5.25-5.25 5.25" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-sage-800 mb-3">
+                Depressão, Luto e Reconstrução de Sentido
+              </h3>
+              <p class="text-graphite-700 leading-relaxed text-sm sm:text-base">
+                Acolhimento sensível e respeitoso em momentos de tristeza profunda, perda de vitalidade, elaboração de perdas, lutos e transições difíceis da vida, respeitando o seu próprio ritmo.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200/70 flex items-center text-xs font-medium text-terracotta-600">
+              <span>Apoio em travessias e recomeços</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Gestação, Maternidade e Saúde da Mulher -->
+          <article class="reveal bg-cream-50 rounded-3xl p-7 sm:p-8 border border-cream-200 shadow-card hover:shadow-soft hover:border-sage-200 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-terracotta-100 text-terracotta-600 flex items-center justify-center mb-6">
+                <!-- Ícone Coração / Acolhimento Maternal -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-sage-800 mb-3">
+                Gestação, Maternidade e Saúde da Mulher
+              </h3>
+              <p class="text-graphite-700 leading-relaxed text-sm sm:text-base">
+                Escuta especializada e livre de idealizações para os desafios emocionais da gestação, puerpério, parentalidade, sobrecarga feminina e reorganização da identidade e dos papéis familiares.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200/70 flex items-center text-xs font-medium text-terracotta-600">
+              <span>Cuidado perinatal e ciclos da mulher</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Autoconhecimento, Autoestima e Relações -->
+          <article class="reveal bg-cream-50 rounded-3xl p-7 sm:p-8 border border-cream-200 shadow-card hover:shadow-soft hover:border-sage-200 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center mb-6">
+                <!-- Ícone Bússola / Conexão / Autoconhecimento -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-sage-800 mb-3">
+                Autoconhecimento, Autoestima e Relações
+              </h3>
+              <p class="text-graphite-700 leading-relaxed text-sm sm:text-base">
+                Desenvolvimento pessoal, fortalecimento da autoconfiança, estabelecimento de limites saudáveis e compreensão profunda dos seus padrões afetivos, familiares e interpessoais.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200/70 flex items-center text-xs font-medium text-sage-600">
+              <span>Vínculos saudáveis e autonomia emocional</span>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Micro-CTA discreto abaixo dos cards -->
+        <div class="mt-10 sm:mt-12 text-center reveal">
+          <div class="inline-flex flex-col sm:flex-row items-center gap-2 sm:gap-3 bg-cream-50 border border-cream-300/80 px-6 py-4 rounded-2xl sm:rounded-full shadow-xs">
+            <span class="text-sm text-graphite-700">
+              Tem dúvidas se a terapia é para você?
+            </span>
+            <a 
+              href="https://wa.me/5554996519944?text=Ol%C3%A1%2C%20Fernanda!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20sess%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-sm font-semibold text-sage-700 hover:text-terracotta-600 underline underline-offset-4 transition-colors"
+            >
+              Envie uma mensagem sem compromisso →
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. MODALIDADES DE ATENDIMENTO (PRESENCIAL & ONLINE)
+    ========================================================== -->
+    <section id="como-funciona" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-2xl mx-auto text-center mb-12 sm:mb-16 reveal">
+          <span class="text-xs font-semibold uppercase tracking-widest text-sage-600">
+            Flexibilidade e Conforto
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-sage-800 mt-2">
+            Como Funciona o Atendimento
+          </h2>
+          <p class="text-graphite-700 text-base sm:text-lg mt-3 leading-relaxed">
+            Escolha a modalidade que melhor se adapta à sua rotina, mantendo o mesmo compromisso ético, acolhimento e sigilo profissional.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          
+          <!-- Bloco 1: Atendimento Presencial -->
+          <div class="reveal bg-cream-100/80 rounded-3xl p-8 sm:p-10 border border-cream-200 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-6">
+                <div class="w-12 h-12 rounded-2xl bg-sage-600 text-white flex items-center justify-center">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-sage-100 text-sage-800">
+                  Consultório Particular
+                </span>
+              </div>
+
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-sage-800 mb-3">
+                Atendimento Presencial
+              </h3>
+              <p class="text-graphite-700 leading-relaxed mb-6">
+                Um ambiente reservado, silencioso, confortável e cuidadosamente preparado para que você se sinta à vontade desde a chegada, longe das pressões do cotidiano.
+              </p>
+
+              <ul class="space-y-3 text-sm sm:text-base text-graphite-800 mb-6">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-sage-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Espaço privativo, climatizado e de fácil acesso.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-sage-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Horários organizados com intervalo para preservar sua privacidade.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Espaço Reservado para Endereço do Consultório -->
+            <div class="bg-cream-50 rounded-2xl p-4 border border-cream-300/80 text-sm">
+              <p class="font-semibold text-sage-800 flex items-center gap-1.5">
+                <span>Localização do Consultório:</span>
+              </p>
+              <p class="text-graphite-700 mt-1">
+                [Inserir Endereço Completo — Rua/Avenida, Número, Sala, Bairro, Cidade/RS]
+              </p>
+            </div>
+          </div>
+
+          <!-- Bloco 2: Atendimento Online -->
+          <div class="reveal bg-sage-800 text-cream-50 rounded-3xl p-8 sm:p-10 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-6">
+                <div class="w-12 h-12 rounded-2xl bg-sage-600 text-cream-50 flex items-center justify-center">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <span class="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-sage-700 text-cream-100 border border-sage-600">
+                  Brasil e Exterior
+                </span>
+              </div>
+
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white mb-3">
+                Atendimento Online
+              </h3>
+              <p class="text-cream-100/90 leading-relaxed mb-6">
+                Sessões realizadas por videochamada em plataforma segura e criptografada, oferecendo a mesma qualidade técnica e vínculo terapêutico do encontro presencial.
+              </p>
+
+              <ul class="space-y-3 text-sm sm:text-base text-cream-100 mb-6">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-terracotta-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Sigilo absoluto regulamentado pelo Conselho Federal de Psicologia (CFP).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-terracotta-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Flexibilidade de horários e economia de tempo com deslocamento.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-terracotta-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Atendimento para todo o Brasil e brasileiros que residem no exterior.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-sage-700/70 rounded-2xl p-4 border border-sage-600/80 text-sm text-cream-100">
+              <p class="font-medium">
+                Dica para sua sessão online: basta um celular ou computador com internet estável, fones de ouvido e um espaço onde você se sinta à vontade para falar.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SOBRE A PSICÓLOGA (AUTORIDADE E HUMANIZAÇÃO)
+    ========================================================== -->
+    <section id="sobre" class="py-16 sm:py-24 bg-cream-100/70 border-y border-cream-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Foto Secundária / Retrato Clínico (5 colunas) -->
+          <div class="lg:col-span-5 reveal order-2 lg:order-1">
+            <div class="relative max-w-md mx-auto">
+              <div class="overflow-hidden rounded-[2rem] bg-cream-200 border border-cream-300 shadow-soft aspect-[4/4]">
+                <img 
+                  src="https://placehold.co/800x800/EFE9DE/4F6759?text=Fernanda+Sartori+Gon%C3%A7alves%0APsic%C3%B3loga+Cl%C3%ADnica" 
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x800/EFE9DE/4F6759?text=Psic%C3%B3loga+Fernanda+Sartori';"
+                  alt="Retrato da Psicóloga Fernanda Sartori Gonçalves"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <!-- Selo de Registro CRP Editável -->
+              <div class="mt-4 bg-cream-50 border border-cream-200 rounded-2xl px-5 py-3.5 flex items-center justify-between shadow-xs">
+                <div>
+                  <p class="text-xs text-graphite-700 uppercase tracking-wider font-medium">Registro Profissional</p>
+                  <p class="font-serif text-lg font-semibold text-sage-800">CRP 07/XXXXX</p>
+                </div>
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-sage-100 text-sage-800">
+                  Cadastro e-Psi Ativo
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Texto Biográfico e Manifesto (7 colunas) -->
+          <div class="lg:col-span-7 space-y-6 reveal order-1 lg:order-2">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-terracotta-600">
+                Sobre Mim
+              </span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-sage-800 mt-2">
+                Fernanda Sartori Gonçalves
+              </h2>
+              <p class="text-sage-600 font-medium text-base mt-1">
+                Psicóloga Clínica • Atendimento a Jovens, Adultos e Mulheres
+              </p>
+            </div>
+
+            <div class="space-y-4 text-graphite-700 leading-relaxed text-base">
+              <p>
+                Acredito na psicoterapia como um encontro humano genuíno — um território seguro onde você não precisa carregar tudo sozinho(a) nem se encaixar em expectativas externas para ser ouvido(a).
+              </p>
+              <p>
+                Minha prática clínica é guiada pela ética, pela escuta sensível e pelo respeito profundo à singularidade de cada história, identidade e vivência. Acolho pessoas em diferentes momentos de vida, oferecendo suporte acolhedor e técnico para que você possa elaborar dores, compreender suas emoções e construir relações mais saudáveis consigo e com o mundo.
+              </p>
+            </div>
+
+            <!-- Formação e Abordagem (Blocos Editáveis Limpos) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="bg-cream-50 p-5 rounded-2xl border border-cream-200">
+                <h3 class="font-serif text-xl font-semibold text-sage-800 mb-1.5">
+                  Formação Acadêmica
+                </h3>
+                <p class="text-sm text-graphite-700 leading-relaxed">
+                  Graduação em Psicologia pela [Nome da Universidade]. Pós-graduação / Especialização em [Inserir Especialização, ex: Psicologia Clínica / Saúde Mental / Perinatalidade].
+                </p>
+              </div>
+
+              <div class="bg-cream-50 p-5 rounded-2xl border border-cream-200">
+                <h3 class="font-serif text-xl font-semibold text-sage-800 mb-1.5">
+                  Abordagem Clínica
+                </h3>
+                <p class="text-sm text-graphite-700 leading-relaxed">
+                  Atuação fundamentada na [Inserir Abordagem Teórica, ex: Abordagem Centrada na Pessoa / Psicologia Analítica / Terapia Cognitivo-Comportamental], com foco no acolhimento integral.
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a 
+                href="https://wa.me/5554996519944?text=Ol%C3%A1%2C%20Fernanda!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20sess%C3%B5es."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 bg-sage-600 hover:bg-sage-700 text-white font-medium px-6 py-3.5 rounded-full shadow-xs transition-all"
+              >
+                <span>Agendar uma primeira conversa</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PROVA SOCIAL (REPUTAÇÃO GOOGLE - ÉTICA E PRIVACIDADE)
+    ========================================================== -->
+    <section id="depoimentos" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Cabeçalho com Destaque Nota 4.9 -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-2xl">
+            <span class="text-xs font-semibold uppercase tracking-widest text-sage-600">
+              Experiência de Acolhimento
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-sage-800 mt-2">
+              O que dizem sobre o atendimento
+            </h2>
+            <p class="text-graphite-700 text-base mt-2">
+              Relatos públicos compartilhados no Google, preservando o sigilo e a ética profissional.
+            </p>
+          </div>
+
+          <!-- Card Resumo Nota Google -->
+          <div class="bg-cream-100 border border-cream-300/80 rounded-2xl px-5 py-4 flex items-center gap-4 shrink-0">
+            <div class="text-3xl font-serif font-bold text-sage-800">4.9</div>
+            <div>
+              <div class="text-terracotta-500 text-base leading-none tracking-tight" aria-label="Avaliação 4.9 de 5 estrelas">
+                ★★★★★
+              </div>
+              <p class="text-xs text-graphite-700 font-medium mt-1">
+                Baseado em 17 avaliações no Google
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid de 3 Depoimentos Éticos (Iniciais apenas, focados na postura profissional) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <article class="reveal bg-cream-50 rounded-3xl p-7 border border-cream-200 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="text-terracotta-500 text-sm mb-4">★★★★★</div>
+              <p class="text-graphite-700 text-sm sm:text-base leading-relaxed italic">
+                “Profissional extremamente empática, ética e acolhedora. Desde a primeira sessão me senti em um ambiente seguro para falar sem medo de julgamentos. Tem sido fundamental no meu processo de autoconhecimento.”
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200/70 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-sage-100 text-sage-800 font-serif font-semibold flex items-center justify-center text-sm">
+                M. S.
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-sage-800">Avaliação verificada</p>
+                <p class="text-xs text-graphite-700/80">Google Maps</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="reveal bg-cream-50 rounded-3xl p-7 border border-cream-200 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="text-terracotta-500 text-sm mb-4">★★★★★</div>
+              <p class="text-graphite-700 text-sm sm:text-base leading-relaxed italic">
+                “A Fernanda tem uma escuta muito atenta e sensível. O consultório transmite muita calma e conforto, e as pontuações dela me ajudaram a enxergar meus momentos de ansiedade com mais clareza e leveza.”
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200/70 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-terracotta-100 text-terracotta-600 font-serif font-semibold flex items-center justify-center text-sm">
+                C. R.
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-sage-800">Avaliação verificada</p>
+                <p class="text-xs text-graphite-700/80">Google Maps</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="reveal bg-cream-50 rounded-3xl p-7 border border-cream-200 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="text-terracotta-500 text-sm mb-4">★★★★★</div>
+              <p class="text-graphite-700 text-sm sm:text-base leading-relaxed italic">
+                “Excelente psicóloga! Demonstra muito preparo, respeito e delicadeza em cada atendimento. Faço acompanhamento online e me sinto tão acolhida quanto no presencial. Recomendo de olhos fechados.”
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200/70 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-sage-100 text-sage-800 font-serif font-semibold flex items-center justify-center text-sm">
+                A. L.
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-sage-800">Avaliação verificada</p>
+                <p class="text-xs text-graphite-700/80">Google Maps</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Botão Ver Avaliações no Google -->
+        <div class="mt-10 text-center reveal">
+          <a 
+            href="https://www.google.com/search?q=Psic%C3%B3loga+Fernanda+Sartori+Gon%C3%A7alves" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 bg-cream-100 hover:bg-cream-200 text-sage-800 border border-cream-300 font-medium text-sm px-6 py-3 rounded-full transition-colors"
+          >
+            <!-- Ícone Google G -->
+            <svg class="w-4 h-4" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+            </svg>
+            <span>Ver avaliações no Google</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. PERGUNTAS FREQUENTES (FAQ INTERATIVO / ACCORDION)
+    ========================================================== -->
+    <section id="faq" class="py-16 sm:py-24 bg-cream-100/70 border-t border-cream-200/70">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center mb-12 reveal">
+          <span class="text-xs font-semibold uppercase tracking-widest text-terracotta-600">
+            Tire suas Dúvidas
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-sage-800 mt-2">
+            Perguntas Frequentes
+          </h2>
+          <p class="text-graphite-700 text-base mt-3">
+            Informações importantes para ajudar você a dar o primeiro passo com tranquilidade.
+          </p>
+        </div>
+
+        <div class="space-y-4 reveal" id="faq-container">
+          
+          <!-- Pergunta 1 -->
+          <div class="faq-item bg-cream-50 rounded-2xl border border-cream-200 overflow-hidden transition-colors">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left focus:outline-none">
+              <span class="font-serif text-xl font-semibold text-sage-800">
+                1. Quanto tempo dura cada sessão?
+              </span>
+              <svg class="faq-icon w-5 h-5 text-sage-600 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <p class="px-5 sm:px-6 pb-6 text-graphite-700 text-sm sm:text-base leading-relaxed border-t border-cream-200/50 pt-3">
+                  Cada sessão de psicoterapia tem duração média de <strong>50 minutos</strong>. Os encontros costumam acontecer semanalmente, em dia e horário fixos combinados previamente, mas a frequência pode ser ajustada conforme a necessidade clínica de cada momento.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pergunta 2 -->
+          <div class="faq-item bg-cream-50 rounded-2xl border border-cream-200 overflow-hidden transition-colors">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left focus:outline-none">
+              <span class="font-serif text-xl font-semibold text-sage-800">
+                2. Como funciona a primeira conversa/sessão?
+              </span>
+              <svg class="faq-icon w-5 h-5 text-sage-600 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <p class="px-5 sm:px-6 pb-6 text-graphite-700 text-sm sm:text-base leading-relaxed border-t border-cream-200/50 pt-3">
+                  O primeiro encontro é um espaço de acolhimento mútuo. Você não precisa vir com um discurso pronto: conversaremos sobre o que motivou sua busca pela terapia neste momento, suas expectativas e como funciona o processo terapêutico, sempre no seu ritmo e sem pressa.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pergunta 3 -->
+          <div class="faq-item bg-cream-50 rounded-2xl border border-cream-200 overflow-hidden transition-colors">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left focus:outline-none">
+              <span class="font-serif text-xl font-semibold text-sage-800">
+                3. O atendimento online tem a mesma eficácia do presencial?
+              </span>
+              <svg class="faq-icon w-5 h-5 text-sage-600 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <p class="px-5 sm:px-6 pb-6 text-graphite-700 text-sm sm:text-base leading-relaxed border-t border-cream-200/50 pt-3">
+                  Sim. Diversos estudos científicos e a prática clínica demonstram que a psicoterapia online oferece a mesma qualidade e profundidade do atendimento presencial, desde que realizada em um ambiente privado onde você se sinta confortável para falar livremente.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pergunta 4 -->
+          <div class="faq-item bg-cream-50 rounded-2xl border border-cream-200 overflow-hidden transition-colors">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left focus:outline-none">
+              <span class="font-serif text-xl font-semibold text-sage-800">
+                4. Como funciona o sigilo profissional na terapia?
+              </span>
+              <svg class="faq-icon w-5 h-5 text-sage-600 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <p class="px-5 sm:px-6 pb-6 text-graphite-700 text-sm sm:text-base leading-relaxed border-t border-cream-200/50 pt-3">
+                  O sigilo é um dever fundamental previsto no Código de Ética Profissional do Psicólogo. Tudo o que é compartilhado durante as sessões — tanto presenciais quanto online — é estritamente confidencial, garantindo a você total segurança e liberdade de expressão.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pergunta 5 -->
+          <div class="faq-item bg-cream-50 rounded-2xl border border-cream-200 overflow-hidden transition-colors">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left focus:outline-none">
+              <span class="font-serif text-xl font-semibold text-sage-800">
+                5. Como agendar um horário?
+              </span>
+              <svg class="faq-icon w-5 h-5 text-sage-600 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <p class="px-5 sm:px-6 pb-6 text-graphite-700 text-sm sm:text-base leading-relaxed border-t border-cream-200/50 pt-3">
+                  O agendamento é feito de forma simples e direta pelo WhatsApp <strong>(54) 99651-9944</strong>. Basta enviar uma mensagem informando sua preferência de turno (manhã, tarde ou noite) e se deseja atendimento presencial ou online.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CHAMADA FINAL PARA AGENDAMENTO (CONVERSÃO SERENA)
+    ========================================================== -->
+    <section id="contato" class="py-16 sm:py-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="bg-sage-700 text-cream-50 rounded-[2.25rem] p-8 sm:p-14 text-center relative overflow-hidden shadow-soft">
+          <!-- Detalhe orgânico sutil -->
+          <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-sage-600/50 blur-2xl"></div>
+          <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-terracotta-500/20 blur-2xl"></div>
+
+          <div class="relative z-10 max-w-2xl mx-auto space-y-6">
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-white leading-tight">
+              Pronto(a) para cuidar da sua saúde emocional com acolhimento?
+            </h2>
+            <p class="text-cream-100/90 text-base sm:text-lg leading-relaxed">
+              Entre em contato pelo WhatsApp para verificar a disponibilidade de horários e esclarecer dúvidas sobre valores e funcionamento das sessões.
+            </p>
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+              <a 
+                href="https://wa.me/5554996519944?text=Ol%C3%A1%2C%20Fernanda!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20sess%C3%B5es."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-cream-50 hover:bg-white text-sage-800 font-semibold px-8 py-4 rounded-full shadow-md transition-all"
+              >
+                <svg class="w-5 h-5 text-sage-700 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                </svg>
+                <span>Agendar pelo WhatsApp: (54) 99651-9944</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       8. RODAPÉ, ÉTICA PROFISSIONAL E NOTA DE EMERGÊNCIA
+  ========================================================== -->
+  <footer class="bg-sage-800 text-cream-100 pt-14 pb-10 border-t border-sage-700">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-sage-700/80">
+        
+        <!-- Identificação Profissional -->
+        <div class="md:col-span-5 space-y-3">
+          <p class="font-serif text-2xl font-semibold text-white">
+            Fernanda Sartori Gonçalves
+          </p>
+          <p class="text-sm text-cream-200 font-medium">
+            Psicóloga Clínica • CRP 07/XXXXX
+          </p>
+          <p class="text-sm text-cream-200/80 leading-relaxed max-w-sm">
+            Atendimento psicológico ético, sigiloso e acolhedor nas modalidades presencial e online. Espaço seguro e respeitoso à diversidade (LGBTQ+ Friendly).
+          </p>
+        </div>
+
+        <!-- Links Rápidos -->
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-cream-200">
+            Navegação
+          </h3>
+          <ul class="space-y-2 text-sm text-cream-100/85">
+            <li><a href="#inicio" class="hover:text-white transition-colors">Início</a></li>
+            <li><a href="#como-funciona" class="hover:text-white transition-colors">Como Funciona</a></li>
+            <li><a href="#areas" class="hover:text-white transition-colors">Áreas de Acolhimento</a></li>
+            <li><a href="#sobre" class="hover:text-white transition-colors">Sobre Mim</a></li>
+            <li><a href="#depoimentos" class="hover:text-white transition-colors">Depoimentos</a></li>
+            <li><a href="#faq" class="hover:text-white transition-colors">Perguntas Frequentes</a></li>
+          </ul>
+        </div>
+
+        <!-- Contato Direto -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-cream-200">
+            Contato e Agendamento
+          </h3>
+          <p class="text-sm text-cream-100/90">
+            WhatsApp: 
+            <a 
+              href="https://wa.me/5554996519944?text=Ol%C3%A1%2C%20Fernanda!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20sess%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-white hover:underline underline-offset-4"
+            >
+              (54) 99651-9944
+            </a>
+          </p>
+          <p class="text-sm text-cream-200/80">
+            Atendimento com hora marcada • Presencial e Online.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Nota Obrigatória de Ética e Emergência (CFP) -->
+      <div class="mt-8 bg-sage-700/60 border border-sage-600/70 rounded-2xl p-4 sm:p-5 text-xs sm:text-[13px] text-cream-100/90 leading-relaxed">
+        <p>
+          <strong class="text-white font-semibold">Aviso Importante sobre Emergências:</strong> Este site tem caráter exclusivamente informativo e institucional, em conformidade com o Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005). Não realizamos atendimento de urgência ou emergência psiquiátrica. Caso você ou alguém próximo esteja passando por uma crise aguda ou sofrimento emocional intenso, entre em contato gratuitamente com o <strong>CVV (Centro de Valorização da Vida) pelo telefone 188</strong> (atendimento 24 horas) ou procure o serviço de saúde / pronto atendimento mais próximo.
+        </p>
+      </div>
+
+      <!-- Direitos Autorais -->
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream-200/70">
+        <p>© <span id="current-year"></span> Fernanda Sartori Gonçalves — Psicóloga Clínica. Todos os direitos reservados.</p>
+        <p>Ética, acolhimento e sigilo profissional.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       BOTÃO FLUTUANTE DISCRETO DO WHATSAPP
+  ========================================================== -->
+  <a 
+    href="https://wa.me/5554996519944?text=Ol%C3%A1%2C%20Fernanda!%20Encontrei%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20sess%C3%B5es."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Conversar pelo WhatsApp com a Psicóloga Fernanda Sartori Gonçalves"
+    class="fixed bottom-5 right-5 z-40 group flex items-center gap-2.5 bg-sage-600 hover:bg-sage-700 text-white p-3.5 sm:px-5 sm:py-3.5 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-sage-200"
+  >
+    <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+    </svg>
+    <span class="hidden sm:inline text-sm font-medium pr-1">Agendar pelo WhatsApp</span>
+  </a>
+
+  <!-- =========================================================
+       SCRIPTS INTERATIVOS (MENU MOBILE, FAQ ACCORDION, REVEAL)
+  ========================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Ano atual automático no rodapé
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // 2. Controle do Menu Mobile
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      function toggleMobileMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden', isHidden);
+        iconClose.classList.toggle('hidden', !isHidden);
+        mobileBtn.setAttribute('aria-expanded', String(isHidden));
+      }
+
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', toggleMobileMenu);
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            if (!mobileMenu.classList.contains('hidden')) {
+              toggleMobileMenu();
+            }
+          });
+        });
+      }
+
+      // 3. Acordeão Interativo do FAQ
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(item => {
+        const trigger = item.querySelector('.faq-trigger');
+        trigger.addEventListener('click', () => {
+          const isOpen = item.classList.contains('open');
+          // Fecha os demais itens para manter a leitura limpa
+          faqItems.forEach(other => other.classList.remove('open'));
+          if (!isOpen) {
+            item.classList.add('open');
+          }
+        });
+      });
+
+      // 4. Animação suave de entrada (Intersection Observer)
+      const revealElements = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('active');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.12,
+          rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealElements.forEach(el => observer.observe(el));
+      } else {
+        revealElements.forEach(el => el.classList.add('active'));
+      }
+    });
+  </script>
+</body>
+</html>
